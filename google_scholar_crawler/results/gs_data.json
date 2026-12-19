@@ -18,7 +18,7 @@
   ],
   "email_domain": "@std.uestc.edu.cn",
   "homepage": "https://jc-gong.github.io/",
-  "citedby": 74,
+  "citedby": 78,
   "publications": {
     "RWWijlcAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -30,7 +30,7 @@
       },
       "filled": false,
       "author_pub_id": "RWWijlcAAAAJ:u5HHmVD_uO8C",
-      "num_citations": 41,
+      "num_citations": 43,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15052481282793386037",
       "cites_id": [
         "15052481282793386037"
@@ -46,7 +46,7 @@
       },
       "filled": false,
       "author_pub_id": "RWWijlcAAAAJ:u-x6o8ySG0sC",
-      "num_citations": 22,
+      "num_citations": 23,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17198769545313879669",
       "cites_id": [
         "17198769545313879669"
@@ -62,7 +62,7 @@
       },
       "filled": false,
       "author_pub_id": "RWWijlcAAAAJ:2osOgNQ5qMEC",
-      "num_citations": 10,
+      "num_citations": 11,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17534990942758526253",
       "cites_id": [
         "17534990942758526253"
@@ -100,7 +100,7 @@
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
       "bib": {
-        "title": "MC-QRA: Quantitative Spatiotemporal Risk Assessment and Probabilistic Dependency Analysis of Maritime Cyber Attacks",
+        "title": "MC-QRA: quantitative spatiotemporal risk assessment and probabilistic dependency analysis of maritime cyber attacks",
         "pub_year": "2026",
         "citation": "Reliability Engineering & System Safety, 113823, 2026"
       },
@@ -121,14 +121,11 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 74,
+  "citedby5y": 78,
   "hindex": 3,
   "hindex5y": 3,
   "i10index": 3,
   "i10index5y": 3,
-  "cites_per_year": {
-    "2025": 2,
-    "2026": 66
-  },
-  "updated": "2026-11-28 13:28:59.208848"
+  "cites_per_year": {},
+  "updated": "2026-12-19 22:48:40.207616"
 }
